@@ -1,0 +1,4 @@
+[submodule "src/navigation_stack/ground_stack"]
+	path = src/navigation_stack/ground_stack
+	url = git@github.com:rap-lab-org/ground_stack.git
+	branch = humble

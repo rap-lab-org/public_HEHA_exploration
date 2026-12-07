@@ -1,0 +1,5 @@
+<library path="planner_panel">
+  <class name="planner/PlannerPanel" type="planner::PlannerPanel" base_class_type="rviz_common::Panel">
+    <description>What each robot of planner_node does, and the frontiers of the planning graph</description>
+  </class>
+</library>

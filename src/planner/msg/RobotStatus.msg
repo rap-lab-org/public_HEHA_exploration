@@ -1,0 +1,16 @@
+string name
+string state
+string planning
+geometry_msgs/Point position
+int32 goal
+geometry_msgs/Point vertex
+float32 time_to_goal
+float32 since_progress
+float32 plan_age
+int32[] route
+uint32 roadmap_nodes
+uint32 reachable
+uint32 nearby
+uint32 looking
+geometry_msgs/Point[] avoided
+string event

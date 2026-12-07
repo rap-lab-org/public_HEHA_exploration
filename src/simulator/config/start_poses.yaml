@@ -1,0 +1,4 @@
+# Start pose of each robot in the hall, in metres and radians: x, y, the height z of the ground
+# under it, and yaw
+quadruped: {x: 0.0, y: -1.0, z: 0.0, yaw: 0.0}
+wheel: {x: 0.0, y: 1.0, z: 0.0, yaw: 0.0}

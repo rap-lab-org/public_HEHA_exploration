@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!-- The AgileX Scout Mini, from urdf/scout_mini.urdf.xacro and urdf/scout_mini_wheel.xacro of
+     scout_description (https://github.com/agilexrobotics/scout_ros, BSD), only to be shown: the
+     body and the four wheels, with no inertia, collisions or Gazebo plugins. base_link is 0.101 m
+     above the axles; the wheels of the mesh have a radius of 0.08 m (not 0.16 m as in the xacro),
+     so it is 0.181 m above the ground, and the top of the body 0.25 m. -->
+<robot name="scout_mini">
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707 0 -1.5707"/>
+      <geometry>
+        <mesh filename="package://scout_description/meshes/scout_mini_base_link.dae"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="front_right_wheel_link">
+    <visual><geometry><mesh filename="package://scout_description/meshes/wheel.dae"/></geometry></visual>
+  </link>
+  <link name="front_left_wheel_link">
+    <visual><geometry><mesh filename="package://scout_description/meshes/wheel.dae"/></geometry></visual>
+  </link>
+  <link name="rear_left_wheel_link">
+    <visual><geometry><mesh filename="package://scout_description/meshes/wheel.dae"/></geometry></visual>
+  </link>
+  <link name="rear_right_wheel_link">
+    <visual><geometry><mesh filename="package://scout_description/meshes/wheel.dae"/></geometry></visual>
+  </link>
+  <!-- wheelbase 0.463951, track 0.416503, wheel_vertical_offset -0.100998 -->
+  <joint name="front_right_wheel" type="fixed">
+    <parent link="base_link"/><child link="front_right_wheel_link"/>
+    <origin xyz="0.2319755 -0.2082515 -0.100998" rpy="1.57 0 0"/>
+  </joint>
+  <joint name="front_left_wheel" type="fixed">
+    <parent link="base_link"/><child link="front_left_wheel_link"/>
+    <origin xyz="0.2319755 0.2082515 -0.100998" rpy="-1.57 0 0"/>
+  </joint>
+  <joint name="rear_left_wheel" type="fixed">
+    <parent link="base_link"/><child link="rear_left_wheel_link"/>
+    <origin xyz="-0.2319755 0.2082515 -0.100998" rpy="-1.57 0 0"/>
+  </joint>
+  <joint name="rear_right_wheel" type="fixed">
+    <parent link="base_link"/><child link="rear_right_wheel_link"/>
+    <origin xyz="-0.2319755 -0.2082515 -0.100998" rpy="1.57 0 0"/>
+  </joint>
+</robot>
